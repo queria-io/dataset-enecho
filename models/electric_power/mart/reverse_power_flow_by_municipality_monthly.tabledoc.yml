@@ -1,10 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 市町村別逆潮流量（2022〜2024年度・月次）
-description: |-
-  電力調査統計の、市区町村別・電源別・月次の逆潮流量（MWh、2022〜2024年度）です。
+title:
+  ja: 市町村別逆潮流量（2022〜2024年度・月次）
+  en: Reverse power flow by municipality (FY2022 to FY2024, monthly)
+description:
+  ja: |-
+    電力調査統計の、市区町村別・電源別・月次の逆潮流量です（MWh、2022〜2024 年度）。
 
-  - 市区町村コードの列はありません。市区町村名は都道府県の中でも一意ではありません。
-  - 原典で単位に満たない「α」のセルは NULL です。蓄電池の列は2022年度が NULL です。
+    - 原典で単位に満たないことを表す「α」のセルは、NULL にしています。蓄電池の列は、2022 年度が NULL です。
+  en: |-
+    Monthly reverse power flow (power fed back into the grid) by municipality and power source, from the Electric Power Statistics Survey (MWh, FY2022 to FY2024).
+
+    - Cells marked "α" in the source, meaning below the unit of publication, are NULL. The storage battery column is NULL for FY2022.
 topics:
   - 経済産業省
   - 資源エネルギー庁
@@ -24,12 +30,12 @@ columns:
     title: 月
   - name: year_month
     title: 年月（YYYYMM）
-  - name: pref_code
+  - name: prefecture_code
     title: 都道府県コード（全国地方公共団体コード 2 桁）
     entity: prefecture
-  - name: pref_name
+  - name: prefecture
     title: 都道府県名
-  - name: municipality_name
+  - name: city_and_county
     title: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
   - name: hydro_mwh
     title: 水力の逆潮流量（MWh）

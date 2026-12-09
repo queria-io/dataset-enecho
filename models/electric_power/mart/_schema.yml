@@ -1,15 +1,15 @@
 version: 2
 
 models:
-  - name: power_demand_by_prefecture
+  - name: power_demand_by_prefecture_monthly
     access: public
     columns:
       - name: fiscal_year
       - name: year
       - name: month
       - name: year_month
-      - name: pref_code
-      - name: pref_name
+      - name: prefecture_code
+      - name: prefecture
       - name: extra_high_demand_mwh
       - name: extra_high_retailers
       - name: high_demand_mwh
@@ -22,15 +22,15 @@ models:
       - name: total_retailers
       - name: published_as_of
 
-  - name: power_generation_by_prefecture
+  - name: power_generation_by_prefecture_monthly
     access: public
     columns:
       - name: fiscal_year
       - name: year
       - name: month
       - name: year_month
-      - name: pref_code
-      - name: pref_name
+      - name: prefecture_code
+      - name: prefecture
       - name: hydro_mwh
       - name: thermal_mwh
       - name: nuclear_mwh
@@ -45,7 +45,7 @@ models:
       - name: total_mwh
       - name: published_as_of
 
-  - name: power_demand_by_operator
+  - name: power_demand_by_operator_monthly
     access: public
     columns:
       - name: fiscal_year
@@ -76,7 +76,7 @@ models:
       - name: total_demand_mwh
       - name: published_as_of
 
-  - name: power_generation_by_operator
+  - name: power_generation_by_operator_monthly
     access: public
     columns:
       - name: fiscal_year
@@ -114,15 +114,15 @@ models:
       - name: total_mwh
       - name: published_as_of
 
-  - name: power_plants_by_prefecture
+  - name: power_plants_by_prefecture_monthly
     access: public
     columns:
       - name: fiscal_year
       - name: year
       - name: month
       - name: year_month
-      - name: pref_code
-      - name: pref_name
+      - name: prefecture_code
+      - name: prefecture
       - name: hydro_plants
       - name: hydro_capacity_kw
       - name: thermal_plants
@@ -149,31 +149,31 @@ models:
       - name: total_capacity_kw
       - name: published_as_of
 
-  - name: power_demand_by_municipality
+  - name: power_demand_by_municipality_monthly
     access: public
     columns:
       - name: fiscal_year
       - name: year
       - name: month
       - name: year_month
-      - name: pref_code
-      - name: pref_name
-      - name: municipality_name
+      - name: prefecture_code
+      - name: prefecture
+      - name: city_and_county
       - name: extra_high_and_high_demand_mwh
       - name: low_demand_mwh
       - name: total_demand_mwh
       - name: published_as_of
 
-  - name: reverse_power_flow_by_municipality
+  - name: reverse_power_flow_by_municipality_monthly
     access: public
     columns:
       - name: fiscal_year
       - name: year
       - name: month
       - name: year_month
-      - name: pref_code
-      - name: pref_name
-      - name: municipality_name
+      - name: prefecture_code
+      - name: prefecture
+      - name: city_and_county
       - name: hydro_mwh
       - name: thermal_mwh
       - name: nuclear_mwh
@@ -186,7 +186,7 @@ models:
       - name: total_mwh
       - name: published_as_of
 
-  - name: power_thermal_fuel_by_type
+  - name: power_thermal_fuel_by_type_monthly
     access: public
     columns:
       - name: fiscal_year
@@ -203,7 +203,7 @@ models:
       - name: month_end_stock_quantity
       - name: published_as_of
 
-  - name: power_plants_by_operator
+  - name: power_plants_by_operator_monthly
     access: public
     columns:
       - name: fiscal_year
@@ -299,7 +299,7 @@ models:
       - name: total_plants
       - name: total_capacity_kw
 
-  - name: captive_power_generation_by_area
+  - name: captive_power_generation_by_area_monthly
     access: public
     columns:
       - name: fiscal_year
@@ -319,15 +319,15 @@ models:
       - name: transmission_via_exchange_mwh
       - name: self_consumption_mwh
 
-  - name: captive_power_generation_by_prefecture
+  - name: captive_power_generation_by_prefecture_monthly
     access: public
     columns:
       - name: fiscal_year
       - name: year
       - name: month
       - name: year_month
-      - name: pref_code
-      - name: pref_name
+      - name: prefecture_code
+      - name: prefecture
       - name: power_source_group
       - name: power_source_name
       - name: is_reference
@@ -341,12 +341,12 @@ models:
       - name: transmission_via_exchange_mwh
       - name: self_consumption_mwh
 
-  - name: captive_power_plants_by_prefecture
+  - name: captive_power_plants_by_prefecture_annual
     access: public
     columns:
       - name: fiscal_year
-      - name: pref_code
-      - name: pref_name
+      - name: prefecture_code
+      - name: prefecture
       - name: power_source_group
       - name: power_source_name
       - name: is_reference

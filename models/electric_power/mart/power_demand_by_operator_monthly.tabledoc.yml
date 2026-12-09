@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 電力需要実績（事業者別・2016年度〜・月次）
-description: |-
-  電力調査統計の、小売電気事業者等ごとの月次の電力需要量（MWh）です。
+title:
+  ja: 電力需要実績（事業者別・2016年度〜・月次）
+  en: Electricity demand by operator (FY2016 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、小売電気事業者等ごとの月次の電力需要量です（MWh）。
 
-  - みなし小売電気事業者以外は自由料金の列だけを持ち、他の列は NULL です。
-  - 事業者名は月内でも一意ではありません。全事業者計の行はありません。
+    - みなし小売電気事業者以外では、自由料金の列だけに値が入り、ほかの列は NULL です。
+    - 事業者名は、同じ月の中でも重複することがあります。全事業者計の行はありません。
+  en: |-
+    Monthly electricity demand by retail electricity operator, from the Electric Power Statistics Survey (MWh).
+
+    - For operators other than deemed retail electricity operators, only the deregulated-rate columns have values and the other columns are NULL.
+    - Operator names can be duplicated even within a month. There is no row for the total of all operators.
 topics:
   - 経済産業省
   - 資源エネルギー庁

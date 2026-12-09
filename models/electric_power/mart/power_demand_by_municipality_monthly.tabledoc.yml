@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 市町村別需要電力量（2022〜2024年度・月次）
-description: |-
-  電力調査統計の、市区町村別・月次の需要電力量（MWh、2022〜2024年度）です。
+title:
+  ja: 市町村別需要電力量（2022〜2024年度・月次）
+  en: Electricity demand by municipality (FY2022 to FY2024, monthly)
+description:
+  ja: |-
+    電力調査統計の、市区町村別・月次の需要電力量です（MWh、2022〜2024 年度）。
 
-  - 市区町村コードの列はありません。市区町村名は都道府県の中でも一意ではありません（北海道の泊村など）。
-  - 政令指定都市は市単位、東京都特別区は区単位です。
+    - 市区町村コードの列はありません。市区町村名は、同じ都道府県の中でも重複することがあります（北海道の泊村など）。
+    - 政令指定都市は市単位、東京都特別区は区単位で収録しています。
+  en: |-
+    Monthly electricity demand by municipality, from the Electric Power Statistics Survey (MWh, FY2022 to FY2024).
+
+    - There is no municipality code column. Municipality names can be duplicated even within a prefecture (for example, Tomari Village in Hokkaido).
+    - Designated cities are recorded at the city level, and the special wards of Tokyo at the ward level.
 topics:
   - 経済産業省
   - 資源エネルギー庁
@@ -22,12 +30,12 @@ columns:
     title: 月
   - name: year_month
     title: 年月（YYYYMM）
-  - name: pref_code
+  - name: prefecture_code
     title: 都道府県コード（全国地方公共団体コード 2 桁）
     entity: prefecture
-  - name: pref_name
+  - name: prefecture
     title: 都道府県名
-  - name: municipality_name
+  - name: city_and_county
     title: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
   - name: extra_high_and_high_demand_mwh
     title: 特別高圧／高圧の需要電力量（MWh。原典で特別高圧と高圧は分かれていない）

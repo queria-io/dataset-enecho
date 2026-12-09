@@ -1,10 +1,12 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 都道府県別発電所数・最大出力（2019年度〜・月次）
-description: |-
-  電力調査統計の、電気事業者の発電所の都道府県別・月次の発電所数と最大出力（kW）です。
-
-  - バイオマスと廃棄物は火力からの再掲で、火力の計と合計に含まれ、新エネルギー等の計には含まれません。
-  - 全国計の行はありません。
+title:
+  ja: 都道府県別発電所数・最大出力（2019年度〜・月次）
+  en: Power plants and maximum output by prefecture (FY2019 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、電気事業者の発電所の都道府県別・月次の発電所数と最大出力です（kW）。
+  en: |-
+    Monthly number of power plants of electric utilities and their maximum output (kW), by prefecture, from the Electric Power Statistics Survey.
 topics:
   - 経済産業省
   - 資源エネルギー庁
@@ -25,10 +27,10 @@ columns:
     title: 月
   - name: year_month
     title: 年月（YYYYMM）
-  - name: pref_code
+  - name: prefecture_code
     title: 都道府県コード（全国地方公共団体コード 2 桁）
     entity: prefecture
-  - name: pref_name
+  - name: prefecture
     title: 都道府県名
   - name: hydro_plants
     title: 水力発電所の発電所数

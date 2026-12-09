@@ -1,9 +1,15 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: enecho
-title: 資源エネルギー庁 電力調査統計・総合エネルギー統計・石油製品価格調査
-description: |-
-  電力の需要・発電・発電所（電力調査統計）、国のエネルギー需給（総合エネルギー統計）、給油所の小売価格（石油製品価格調査）を収録した統計です。
-  出典は資源エネルギー庁の公表統計です。
+title:
+  ja: 資源エネルギー庁 電力調査統計・総合エネルギー統計・石油製品価格調査
+  en: "Agency for Natural Resources and Energy: Electric Power Statistics, Comprehensive Energy Statistics, and Petroleum Product Price Survey"
+description:
+  ja: |-
+    電力の需要・発電・発電所（電力調査統計）、国のエネルギー需給（総合エネルギー統計）、給油所の小売価格（石油製品価格調査）を収録した統計です。
+    出典は資源エネルギー庁の公表統計です。
+  en: |-
+    Statistics on electricity demand, power generation, and power plants (Electric Power Statistics Survey), national energy supply and demand (Comprehensive Energy Statistics), and retail prices at gas stations (Petroleum Product Price Survey).
+    The source is the statistics published by the Agency for Natural Resources and Energy.
 image: cover.png
 topics:
   - 資源エネルギー庁

@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自家用発電実績（地域別・原動力別・2017年度〜・月次）
-description: |-
-  電力調査統計の、自家用発電の10地域別・原動力別・月次の発電電力量と行き先（MWh、2017〜2023年度）です。
+title:
+  ja: 自家用発電実績（地域別・原動力別・2017年度〜・月次）
+  en: Captive power generation by region and power source (FY2017 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、自家用発電の 10 地域別・原動力別・月次の発電電力量と送電先別の電力量です（MWh、2017〜2023 年度）。
 
-  - 合計と内訳と再掲が同じ列に並びます。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると二重に数えます。
-  - 2024年度以降は captive_power_generation_by_prefecture に続きます。
-  - 原典の食い違い（2021年度上期の近畿など）をそのまま収録しています。
+    - 合計の行・内訳の行・再掲の行が同じ列に入っています。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると、二重に集計されます。
+    - 2024 年度以降は captive_power_generation_by_prefecture_monthly に収録しています。
+    - 原典の食い違い（2021 年度上期の近畿など）は、そのまま収録しています。
+  en: |-
+    Monthly generation of captive power (power generation facilities owned by electricity users) by 10 regions and power source, with the amounts delivered to each recipient, from the Electric Power Statistics Survey (MWh, FY2017 to FY2023).
+
+    - Total rows, breakdown rows, and memo ("re-listed") rows are in the same columns. Summing rows where `is_reference` is true together with rows where `power_source_name` is the subtotal ("計") double counts.
+    - Data from FY2024 onward are in captive_power_generation_by_prefecture_monthly.
+    - Inconsistencies in the source (for example, Kinki in the first half of FY2021) are kept as published.
 topics:
   - 経済産業省
   - 資源エネルギー庁
