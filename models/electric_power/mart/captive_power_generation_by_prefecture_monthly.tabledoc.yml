@@ -1,11 +1,20 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自家用発電所等実績（都道府県別・原動力別・2024年度〜・月次）
-description: |-
-  電力調査統計の、自家用発電の都道府県別・原動力別・月次の最大出力と発電電力量（2024年度〜）です。
+title:
+  ja: 自家用発電所等実績（都道府県別・原動力別・2024年度〜・月次）
+  en: Captive power generation by prefecture and power source (FY2024 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、自家用発電の都道府県別・原動力別・月次の最大出力と発電電力量です（2024 年度〜）。
 
-  - 合計と内訳と再掲が同じ列に並びます。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると二重に数えます。
-  - 新エネルギーの計はバイオマスの再掲を含み、captive_power_generation_by_area_monthly と区分の定義が違います。
-  - 蓄電池の発電電力量の欄は充電電力量です。
+    - 合計の行・内訳の行・再掲の行が同じ列に入っています。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると、二重に集計されます。
+    - 新エネルギーの計はバイオマスの再掲を含みます。区分の定義が captive_power_generation_by_area_monthly と異なります。
+    - 蓄電池の発電電力量の欄は、充電電力量です。
+  en: |-
+    Monthly maximum output and generation of captive power by prefecture and power source, from the Electric Power Statistics Survey (FY2024 onward).
+
+    - Total rows, breakdown rows, and memo ("re-listed") rows are in the same columns. Summing rows where `is_reference` is true together with rows where `power_source_name` is the subtotal ("計") double counts.
+    - The new energy subtotal includes the biomass memo row, and the category definitions differ from captive_power_generation_by_area_monthly.
+    - For storage batteries, the generation column holds the amount of charging.
 topics:
   - 経済産業省
   - 資源エネルギー庁

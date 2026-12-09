@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 総合エネルギー統計 時系列表（1990年度〜）
-description: |-
-  総合エネルギー統計の時系列表（1990年度〜）の、一次エネルギー供給・最終消費・電源構成・CO2排出量・自給率です。
+title:
+  ja: 総合エネルギー統計 時系列表（1990年度〜）
+  en: Comprehensive Energy Statistics time series (FY1990 onward)
+description:
+  ja: |-
+    総合エネルギー統計の時系列表（1990 年度〜）にある、一次エネルギー供給・最終消費・電源構成・CO2 排出量・自給率です。
 
-  - `value_type` が ratio の行は比率（0.25 = 25%）で、実数と合計できません。
-  - 合計・内訳・再掲が同じ `item_name` 列に並ぶため、絞らずに合計すると二重に数えます。
+    - `value_type` が ratio の行は比率（0.25 = 25%）です。実数の行と合計できません。
+    - 合計・内訳・再掲が同じ `item_name` 列に入っています。絞り込まずに合計すると、二重に集計されます。
+  en: |-
+    Primary energy supply, final consumption, power source composition, CO2 emissions, and self-sufficiency rate from the time-series tables of the Comprehensive Energy Statistics (FY1990 onward).
+
+    - Rows where `value_type` is ratio are ratios (0.25 = 25%) and cannot be summed with absolute values.
+    - Totals, breakdowns, and memo rows are all in the `item_name` column, so summing without filtering double counts.
 topics:
   - 経済産業省
   - 資源エネルギー庁

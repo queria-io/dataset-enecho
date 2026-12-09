@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自家用発電所数・最大出力（地域別・2016〜2023年度・半期）
-description: |-
-  電力調査統計の、自家用発電所の10地域別の発電所数と最大出力（9月末・3月末、2016〜2023年度）です。
+title:
+  ja: 自家用発電所数・最大出力（地域別・2016〜2023年度・半期）
+  en: Captive power plants and maximum output by region (FY2016 to FY2023, semiannual)
+description:
+  ja: |-
+    電力調査統計の、自家用発電所の 10 地域別の発電所数と最大出力です（9 月末・3 月末、2016〜2023 年度）。
 
-  - 電気事業者の発電所とは対象が重ならず、合計しても国内の全量になりません。
-  - 2024年度以降は captive_power_plants_by_prefecture_annual に続きます。全国合計の行はありません。
+    - 電気事業者の発電所は対象に含まれません。合計しても国内の全量にはなりません。
+    - 2024 年度以降は captive_power_plants_by_prefecture_annual に収録しています。全国合計の行はありません。
+  en: |-
+    Number and maximum output of captive power plants by 10 regions, from the Electric Power Statistics Survey (end of September and end of March, FY2016 to FY2023).
+
+    - Plants of electric utilities are not included, so the totals do not add up to all plants in Japan.
+    - Data from FY2024 onward are in captive_power_plants_by_prefecture_annual. There is no national total row.
 topics:
   - 経済産業省
   - 資源エネルギー庁

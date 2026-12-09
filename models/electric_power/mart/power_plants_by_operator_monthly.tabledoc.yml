@@ -1,11 +1,12 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 電気事業者別発電所数・最大出力（2019年度〜・月次）
-description: |-
-  電力調査統計の、電気事業者ごとの月次の発電所数と最大出力（kW）です。
-
-  - バイオマスと廃棄物は火力からの再掲で、火力の計と合計に含まれ、新エネルギー等の計には含まれません。
-  - 種別ごとの発電所数を合計しても発電所の実数になりません。
-  - 同じ月に同じ事業者名が2行並ぶことがあります。
+title:
+  ja: 電気事業者別発電所数・最大出力（2019年度〜・月次）
+  en: Power plants and maximum output by operator (FY2019 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、電気事業者ごとの月次の発電所数と最大出力です（kW）。
+  en: |-
+    Monthly number of power plants and maximum output (kW) by electric utility, from the Electric Power Statistics Survey.
 topics:
   - 経済産業省
   - 資源エネルギー庁
