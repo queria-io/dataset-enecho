@@ -4,7 +4,7 @@ description: |-
   電力調査統計の、電気事業者の発電所の都道府県別・月次の発電電力量（MWh）です。
 
   - バイオマスと廃棄物は火力からの再掲で、火力の計と合計に含まれ、新エネルギー等の計には含まれません。
-  - 自家用発電は含みません（captive_power_generation_by_prefecture にあります）。全国計の行はありません。
+  - 自家用発電は含みません（captive_power_generation_by_prefecture_monthly にあります）。全国計の行はありません。
 topics:
   - 経済産業省
   - 資源エネルギー庁
@@ -24,10 +24,10 @@ columns:
     title: 月
   - name: year_month
     title: 年月（YYYYMM）
-  - name: pref_code
+  - name: prefecture_code
     title: 都道府県コード（全国地方公共団体コード 2 桁）
     entity: prefecture
-  - name: pref_name
+  - name: prefecture
     title: 都道府県名
   - name: hydro_mwh
     title: 水力発電所の発電電力量（MWh）

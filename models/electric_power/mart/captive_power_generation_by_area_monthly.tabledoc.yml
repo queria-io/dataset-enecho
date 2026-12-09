@@ -4,7 +4,7 @@ description: |-
   電力調査統計の、自家用発電の10地域別・原動力別・月次の発電電力量と行き先（MWh、2017〜2023年度）です。
 
   - 合計と内訳と再掲が同じ列に並びます。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると二重に数えます。
-  - 2024年度以降は captive_power_generation_by_prefecture に続きます。
+  - 2024年度以降は captive_power_generation_by_prefecture_monthly に続きます。
   - 原典の食い違い（2021年度上期の近畿など）をそのまま収録しています。
 topics:
   - 経済産業省

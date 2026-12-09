@@ -11,8 +11,8 @@ models:
       - name: area_order
       - name: area_name
       - name: area_level
-      - name: pref_code
-      - name: pref_name
+      - name: prefecture_code
+      - name: prefecture
       - name: price_yen
       - name: fuel_tax_yen
       - name: consumption_tax_rate

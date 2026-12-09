@@ -10,9 +10,9 @@ select
         else cast(left(year_month, 4) as integer) - 1
     end as fiscal_year,
     year_month,
-    pref_code,
-    pref_name,
-    municipality_name,
+    pref_code as prefecture_code,
+    pref_name as prefecture,
+    municipality_name as city_and_county,
     extra_high_and_high_demand_mwh,
     low_demand_mwh,
     total_demand_mwh,

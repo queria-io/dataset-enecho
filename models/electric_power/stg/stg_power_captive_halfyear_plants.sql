@@ -3,8 +3,8 @@
 
 select
     fiscal_year,
-    pref_code,
-    pref_name,
+    pref_code as prefecture_code,
+    pref_name as prefecture,
     power_source_group,
     power_source_name,
     is_reference,

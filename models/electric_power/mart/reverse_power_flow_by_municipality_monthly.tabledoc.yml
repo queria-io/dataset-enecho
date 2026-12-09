@@ -24,12 +24,12 @@ columns:
     title: 月
   - name: year_month
     title: 年月（YYYYMM）
-  - name: pref_code
+  - name: prefecture_code
     title: 都道府県コード（全国地方公共団体コード 2 桁）
     entity: prefecture
-  - name: pref_name
+  - name: prefecture
     title: 都道府県名
-  - name: municipality_name
+  - name: city_and_county
     title: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
   - name: hydro_mwh
     title: 水力の逆潮流量（MWh）

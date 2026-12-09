@@ -1,7 +1,7 @@
 version: 2
 
 models:
-  - name: energy_balance_summary
+  - name: energy_balance_by_item_annual
     access: public
     columns:
       - name: table_no
