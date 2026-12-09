@@ -1,10 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 火力発電燃料実績（2016年度〜・月次）
-description: |-
-  電力調査統計の、電気事業者の火力発電所の燃料種別・月次の受入量・消費量・発熱量・月末貯蔵量です。
+title:
+  ja: 火力発電燃料実績（2016年度〜・月次）
+  en: Fuel for thermal power generation (FY2016 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、電気事業者の火力発電所の燃料種別・月次の受入量・消費量・発熱量・月末貯蔵量です。
 
-  - 数量の単位は燃料種ごとに違い、`quantity_unit` に入っています。
-  - 全国の値だけです。燃料種は2024年度から28種に増えています。
+    - 数量の単位は燃料種ごとに異なります。単位は `quantity_unit` 列に入っています。
+  en: |-
+    Monthly receipts, consumption, calorific value, and end-of-month stock of fuel at thermal power plants of electric utilities, by fuel type, from the Electric Power Statistics Survey.
+
+    - The unit of quantity differs by fuel type and is given in the `quantity_unit` column.
 topics:
   - 経済産業省
   - 資源エネルギー庁

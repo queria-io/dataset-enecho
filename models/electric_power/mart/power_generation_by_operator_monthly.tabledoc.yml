@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 事業者別発電実績（2016年度〜・月次）
-description: |-
-  電力調査統計の、電気事業者ごとの月次の発電電力量（MWh）です。
+title:
+  ja: 事業者別発電実績（2016年度〜・月次）
+  en: Power generation by operator (FY2016 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、電気事業者ごとの月次の発電電力量です（MWh）。
 
-  - バイオマスと廃棄物は火力からの再掲で、火力の計と合計に含まれ、新エネルギー等の計には含まれません。
-  - 事業者名は原典の表記のままで、同じ会社が別の文字列になる月があります。
+    - バイオマスと廃棄物は火力の再掲です。火力の計と合計には含まれ、新エネルギー等の計には含まれません。
+    - 事業者名は原典の表記のままです。同じ会社が月によって別の文字列で記載されていることがあります。
+  en: |-
+    Monthly electricity generation by electric utility, from the Electric Power Statistics Survey (MWh).
+
+    - Biomass and waste are memo rows of thermal power. They are included in the thermal subtotal and the total, but not in the new energy subtotal.
+    - Operator names are kept as written in the source, so the same company may appear under different strings in different months.
 topics:
   - 経済産業省
   - 資源エネルギー庁

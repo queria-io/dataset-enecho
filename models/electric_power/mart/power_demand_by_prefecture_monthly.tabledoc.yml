@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 都道府県別電力需要実績（2016年度〜・月次）
-description: |-
-  電力調査統計の、小売電気事業者が供給した都道府県別・月次の電力需要量（MWh）です。
+title:
+  ja: 都道府県別電力需要実績（2016年度〜・月次）
+  en: Electricity demand by prefecture (FY2016 onward, monthly)
+description:
+  ja: |-
+    電力調査統計の、小売電気事業者が供給した電力の都道府県別・月次の需要量です（MWh）。
 
-  - 小売電気事業者数は区分をまたいで合計できません（全電圧計は重複を除いた数です）。
-  - 全国計の行はありません。
+    - 小売電気事業者数は、区分をまたいで合計できません（全電圧計は重複を除いた数です）。
+    - 全国計の行はありません。
+  en: |-
+    Monthly electricity demand supplied by retail electricity operators, by prefecture, from the Electric Power Statistics Survey (MWh).
+
+    - The number of retail operators cannot be summed across categories (the all-voltage total is a count without duplicates).
+    - There is no national total row.
 topics:
   - 経済産業省
   - 資源エネルギー庁

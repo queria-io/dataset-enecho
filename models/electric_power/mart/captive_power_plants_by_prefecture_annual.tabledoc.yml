@@ -1,10 +1,18 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 自家用発電所数（都道府県別・原動力別・2024年度〜・年度）
-description: |-
-  電力調査統計の、自家用発電所の都道府県別・原動力別・年度の発電所数（2024年度〜）です。
+title:
+  ja: 自家用発電所数（都道府県別・原動力別・2024年度〜・年度）
+  en: Captive power plants by prefecture and power source (FY2024 onward, annual)
+description:
+  ja: |-
+    電力調査統計の、自家用発電所の都道府県別・原動力別・年度の発電所数です（2024 年度〜）。
 
-  - 合計と内訳と再掲が同じ列に並びます。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると二重に数えます。
-  - 新エネルギーの計はバイオマスの再掲を含み、captive_power_plants_by_area と区分の定義が違います。
+    - 合計の行・内訳の行・再掲の行が同じ列に入っています。`is_reference` が true の行と `power_source_name` が「計」の行を混ぜて合計すると、二重に集計されます。
+    - 新エネルギーの計はバイオマスの再掲を含みます。区分の定義が captive_power_plants_by_area と異なります。
+  en: |-
+    Number of captive power plants by prefecture and power source per fiscal year, from the Electric Power Statistics Survey (FY2024 onward).
+
+    - Total rows, breakdown rows, and memo ("re-listed") rows are in the same columns. Summing rows where `is_reference` is true together with rows where `power_source_name` is the subtotal ("計") double counts.
+    - The new energy subtotal includes the biomass memo row, and the category definitions differ from captive_power_plants_by_area.
 topics:
   - 経済産業省
   - 資源エネルギー庁
