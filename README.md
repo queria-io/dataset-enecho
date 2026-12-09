@@ -22,20 +22,20 @@
 
 | テーブル | 内容 | 行数 |
 | --- | --- | ---: |
-| `electric_power.power_demand_by_prefecture` | 電力調査統計の、小売電気事業者が供給した都道府県別・月次の電力需要量（MWh） | 5,828 |
-| `electric_power.power_generation_by_prefecture` | 電力調査統計の、電気事業者の発電所の都道府県別・月次の発電電力量（MWh） | 5,828 |
-| `electric_power.power_demand_by_operator` | 電力調査統計の、小売電気事業者等ごとの月次の電力需要量（MWh） | 78,821 |
-| `electric_power.power_generation_by_operator` | 電力調査統計の、電気事業者ごとの月次の発電電力量（MWh） | 164,424 |
-| `electric_power.power_plants_by_prefecture` | 電力調査統計の、電気事業者の発電所の都道府県別・月次の発電所数と最大出力（kW） | 4,136 |
-| `electric_power.power_plants_by_operator` | 電力調査統計の、電気事業者ごとの月次の発電所数と最大出力（kW） | 130,910 |
+| `electric_power.power_demand_by_prefecture_monthly` | 電力調査統計の、小売電気事業者が供給した都道府県別・月次の電力需要量（MWh） | 5,828 |
+| `electric_power.power_generation_by_prefecture_monthly` | 電力調査統計の、電気事業者の発電所の都道府県別・月次の発電電力量（MWh） | 5,828 |
+| `electric_power.power_demand_by_operator_monthly` | 電力調査統計の、小売電気事業者等ごとの月次の電力需要量（MWh） | 78,821 |
+| `electric_power.power_generation_by_operator_monthly` | 電力調査統計の、電気事業者ごとの月次の発電電力量（MWh） | 164,424 |
+| `electric_power.power_plants_by_prefecture_monthly` | 電力調査統計の、電気事業者の発電所の都道府県別・月次の発電所数と最大出力（kW） | 4,136 |
+| `electric_power.power_plants_by_operator_monthly` | 電力調査統計の、電気事業者ごとの月次の発電所数と最大出力（kW） | 130,910 |
 | `electric_power.captive_power_plants_by_area` | 電力調査統計の、自家用発電所の10地域別の発電所数と最大出力（9月末・3月末、2016〜2023年度） | 160 |
-| `electric_power.captive_power_generation_by_area` | 電力調査統計の、自家用発電の10地域別・原動力別・月次の発電電力量と行き先（MWh、2017〜2023年度） | 19,440 |
-| `electric_power.captive_power_generation_by_prefecture` | 電力調査統計の、自家用発電の都道府県別・原動力別・月次の最大出力と発電電力量（2024年度〜） | 28,200 |
-| `electric_power.captive_power_plants_by_prefecture` | 電力調査統計の、自家用発電所の都道府県別・原動力別・年度の発電所数（2024年度〜） | 2,350 |
-| `electric_power.power_demand_by_municipality` | 電力調査統計の、市区町村別・月次の需要電力量（MWh、2022〜2024年度） | 62,892 |
-| `electric_power.reverse_power_flow_by_municipality` | 電力調査統計の、市区町村別・電源別・月次の逆潮流量（MWh、2022〜2024年度） | 62,892 |
-| `electric_power.power_thermal_fuel_by_type` | 電力調査統計の、電気事業者の火力発電所の燃料種別・月次の受入量・消費量・発熱量・月末貯蔵量 | 3,088 |
-| `total_energy.energy_balance_summary` | 総合エネルギー統計の時系列表（1990年度〜）の、一次エネルギー供給・最終消費・電源構成・CO2排出量・自給率 | 5,723 |
+| `electric_power.captive_power_generation_by_area_monthly` | 電力調査統計の、自家用発電の10地域別・原動力別・月次の発電電力量と行き先（MWh、2017〜2023年度） | 19,440 |
+| `electric_power.captive_power_generation_by_prefecture_monthly` | 電力調査統計の、自家用発電の都道府県別・原動力別・月次の最大出力と発電電力量（2024年度〜） | 28,200 |
+| `electric_power.captive_power_plants_by_prefecture_annual` | 電力調査統計の、自家用発電所の都道府県別・原動力別・年度の発電所数（2024年度〜） | 2,350 |
+| `electric_power.power_demand_by_municipality_monthly` | 電力調査統計の、市区町村別・月次の需要電力量（MWh、2022〜2024年度） | 62,892 |
+| `electric_power.reverse_power_flow_by_municipality_monthly` | 電力調査統計の、市区町村別・電源別・月次の逆潮流量（MWh、2022〜2024年度） | 62,892 |
+| `electric_power.power_thermal_fuel_by_type_monthly` | 電力調査統計の、電気事業者の火力発電所の燃料種別・月次の受入量・消費量・発熱量・月末貯蔵量 | 3,088 |
+| `total_energy.energy_balance_by_item_annual` | 総合エネルギー統計の時系列表（1990年度〜）の、一次エネルギー供給・最終消費・電源構成・CO2排出量・自給率 | 5,723 |
 | `petroleum_and_lpgas.petroleum_retail_price_by_area` | 石油製品価格調査の、給油所のガソリン・軽油・灯油の週次の小売価格（全国・経済産業局・都道府県） | 350,815 |
 
 ## 使い方
@@ -43,8 +43,8 @@
 2024年度の都道府県別の電力需要量を大きい順に並べる:
 
 ```sql
-SELECT pref_name, sum(total_demand_mwh) AS demand_mwh
-FROM enecho.electric_power.power_demand_by_prefecture
+SELECT prefecture, sum(total_demand_mwh) AS demand_mwh
+FROM enecho.electric_power.power_demand_by_prefecture_monthly
 WHERE fiscal_year = 2024
 GROUP BY ALL
 ORDER BY demand_mwh DESC;
@@ -56,7 +56,7 @@ ORDER BY demand_mwh DESC;
 - 電力調査統計の電気事業者の表と自家用発電の表（`captive_*`）は対象が重なりません。足し合わせても国内の全量にはなりません。
 - 値は原典の公表値のままで、調査の見直しをまたぐ接続処理はしていません。
 
-## electric_power.power_demand_by_prefecture
+## electric_power.power_demand_by_prefecture_monthly
 
 電力調査統計の統計表 3-(2)「都道府県別電力需要実績」を、都道府県×月で1レコードとした
 月次データです。2016年度4月以降を収録します。47都道府県のみで、全国計の行はありません。
@@ -65,8 +65,8 @@ ORDER BY demand_mwh DESC;
 - year: 年（INTEGER、暦年）
 - month: 月（INTEGER）
 - year_month: 年月（VARCHAR、YYYYMM）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
-- pref_name: 都道府県名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
+- prefecture: 都道府県名（VARCHAR）
 - extra_high_demand_mwh: 特別高圧の電力需要量（DOUBLE、MWh）
 - extra_high_retailers: 特別高圧で当該月に需要実績のある小売電気事業者数（INTEGER）
 - high_demand_mwh: 高圧の電力需要量（DOUBLE、MWh）
@@ -95,7 +95,7 @@ ORDER BY demand_mwh DESC;
 - 沖縄県の特定需要には高圧が一部含まれる、という注記が原典にあります。
 - 2015年度以前は旧 Excel 形式での配布のため収録していません。
 
-## electric_power.power_generation_by_prefecture
+## electric_power.power_generation_by_prefecture_monthly
 
 電力調査統計の統計表 2-(2)「都道府県別発電実績」を、都道府県×月で1レコードとした
 月次データです。2016年度4月以降を収録します。47都道府県のみで、全国計の行はありません。
@@ -104,8 +104,8 @@ ORDER BY demand_mwh DESC;
 - year: 年（INTEGER、暦年）
 - month: 月（INTEGER）
 - year_month: 年月（VARCHAR、YYYYMM）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
-- pref_name: 都道府県名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
+- prefecture: 都道府県名（VARCHAR）
 - hydro_mwh: 水力発電所の発電電力量（DOUBLE、MWh）
 - thermal_mwh: 火力発電所の発電電力量（DOUBLE、MWh）
 - nuclear_mwh: 原子力発電所の発電電力量（DOUBLE、MWh）
@@ -131,7 +131,7 @@ ORDER BY demand_mwh DESC;
   含まれません。再生可能エネルギーの発電量を出すときにこれらを new_energy_mwh に足すのは
   正しく、thermal_mwh や total_mwh に足すと二重計上になります。
 - storage_battery_mwh は2023年度4月に原典へ足された列です。それ以前の年度は NULL になります。
-- 発電量と power_demand_by_prefecture の需要量は別の統計表です。同じ pref_code と year_month で
+- 発電量と power_demand_by_prefecture_monthly の需要量は別の統計表です。同じ prefecture_code と year_month で
   突き合わせられますが、発電した都道府県と消費した都道府県は送電により一致しません。
   差を県内の過不足として読むことはできません。
 - 全国計は持ちません。都道府県ごとの内訳を足した値が原典の合計セルと丸め誤差程度ずれる行が
@@ -145,7 +145,7 @@ ORDER BY demand_mwh DESC;
   2017年度の前半は原典に記載が無く NULL）。年度計のシートは取り込んでいません。
 - 2015年度以前は旧 Excel 形式での配布のため収録していません。
 
-## electric_power.power_demand_by_operator
+## electric_power.power_demand_by_operator_monthly
 
 電力調査統計の統計表 3-(1)「電力需要実績」を、事業者×月で1レコードとした月次データです。
 2016年度4月以降を収録します（毎月のビルドで伸びます）。原典は1シートに事業者区分ごとの
@@ -209,14 +209,14 @@ ORDER BY demand_mwh DESC;
   丸めの範囲で一致しますが、α を NULL にしている分だけわずかに小さくなります。
   2017年3月のみなし小売電気事業者以外の低圧電灯のように、原典の合計行そのものが
   内訳の和と合っていない月もあります。
-- 都道府県別の power_demand_by_prefecture とは同じ電力調査統計の別表です。粒度が
+- 都道府県別の power_demand_by_prefecture_monthly とは同じ電力調査統計の別表です。粒度が
   事業者と都道府県で違い、契約区分の切り方も違う（本表は自由料金と経過措置料金が先で、
   電圧はその内訳）ため、列を対応づけて突き合わせることはできません。
 - 値は後から改定されます。published_as_of がその月の値の公表時点です。年度計のシートは
   取り込んでいません。
 - 2015年度以前は旧 Excel 形式での配布のため収録していません。
 
-## electric_power.power_generation_by_operator
+## electric_power.power_generation_by_operator_monthly
 
 電力調査統計の統計表 2-(1)「発電実績」を、事業者×月で1レコードとした月次データです。
 2016年度4月以降を収録します。原典の合計行（全事業者計）はありません。
@@ -286,14 +286,14 @@ ORDER BY demand_mwh DESC;
   これも原典どおりです。
 - 2016年度の4月・5月には原典に合計行がありません。他の119か月では、事業者の行を合計した値が
   原典の合計行と一致します（上記の重複掲載と、2022年2月の新エネルギー等の計の 37 MWh を除く）。
-- power_generation_by_prefecture（統計表 2-(2)）は同じ発電実績を都道府県別に集計したものです。
+- power_generation_by_prefecture_monthly（統計表 2-(2)）は同じ発電実績を都道府県別に集計したものです。
   こちらは事業者別で、火力の燃料別内訳と水力の揚水式内訳を持つ一方、地域の内訳はありません。
   事業者と都道府県を突き合わせる鍵は原典にないので、2つの表を結合することはできません。
 - 値は後から改定されます。published_as_of がその月の値の公表時点です（2016年度の全月と
   2017年度の前半は原典に記載が無く NULL）。年度計のシートは取り込んでいません。
 - 2015年度以前は旧 Excel 形式での配布のため収録していません。
 
-## electric_power.power_plants_by_prefecture
+## electric_power.power_plants_by_prefecture_monthly
 
 電力調査統計の統計表 1-(2)「都道府県別発電所数、出力」を、都道府県×月で1レコードとした
 月次データです。2019年度4月以降を収録します。47都道府県のみで、全国計の行はありません。
@@ -302,8 +302,8 @@ ORDER BY demand_mwh DESC;
 - year: 年（INTEGER、暦年）
 - month: 月（INTEGER）
 - year_month: 年月（VARCHAR、YYYYMM）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
-- pref_name: 都道府県名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
+- prefecture: 都道府県名（VARCHAR）
 - hydro_plants: 水力発電所の発電所数（INTEGER）
 - hydro_capacity_kw: 水力発電所の最大出力計（DOUBLE、kW）
 - thermal_plants: 火力発電所の発電所数（INTEGER）
@@ -332,7 +332,7 @@ ORDER BY demand_mwh DESC;
 
 ### 利用上の注意
 
-- 最大出力の単位は kW です。発電実績（power_generation_by_prefecture）は MWh なので、
+- 最大出力の単位は kW です。発電実績（power_generation_by_prefecture_monthly）は MWh なので、
   設備あたりの発電量を出すときは単位を揃えてください。
 - 発電所数と最大出力は数え方が違います。一つの発電所に電源種別の異なる発電機がある場合、
   発電所数は最大出力が最大となる種別にだけ計上され、最大出力は種別ごとに計上されます
@@ -351,15 +351,15 @@ ORDER BY demand_mwh DESC;
 - 2026年4月分は原典の側で都道府県の行がずれています。玄海（佐賀県）と川内（鹿児島県）の
   原子力発電所が、それぞれ長崎県・沖縄県の行に入っています（発電実績の同じ月にも同じずれが
   あります）。原子力を県別に見るときはこの月を除くか、原典の訂正を待ってください。
-- 都道府県×月の粒度と pref_code は power_generation_by_prefecture・power_demand_by_prefecture と
-  共通なので、year_month + pref_code で突き合わせられます。ただし発電実績が2016年度から
+- 都道府県×月の粒度と prefecture_code は power_generation_by_prefecture_monthly・power_demand_by_prefecture_monthly と
+  共通なので、year_month + prefecture_code で突き合わせられます。ただし発電実績が2016年度から
   あるのに対しこの表は2019年度からで、2018年度以前は統計表 1「電気事業者の発電所数、出力」に
   まとめられており都道府県別の内訳がありません。
 - 値は後から改定されます。published_as_of がその月の値の公表時点です。この統計表は年度ごとに
   まとめて公表され直すため、同じ年度の12か月がほぼ同じ日付になります。年度計のシートは
   取り込んでいません。
 
-## electric_power.power_plants_by_operator
+## electric_power.power_plants_by_operator_monthly
 
 電力調査統計の統計表 1-(1)「電気事業者の発電所数、出力」を、事業者×月で1レコードとした
 月次データです。2019年度4月以降を収録します。原典の合計行（全事業者計）はありません。
@@ -422,7 +422,7 @@ ORDER BY demand_mwh DESC;
 
 ### 利用上の注意
 
-- 最大出力の単位は kW です。発電実績（power_generation_by_operator）は MWh なので、
+- 最大出力の単位は kW です。発電実績（power_generation_by_operator_monthly）は MWh なので、
   設備あたりの発電量を出すときは単位を揃えてください。
 - 発電所数と最大出力は数え方が違います。一つの発電所に電源種別の異なる発電機がある場合、
   発電所数は最大出力が最大となる種別にだけ計上され、最大出力は種別ごとに計上されます
@@ -456,7 +456,7 @@ ORDER BY demand_mwh DESC;
   他の84か月では、事業者の行を合計した値が原典の合計行とおおむね一致します。一致しないのは
   3か月（2021年6月・2022年2月・2023年7月。最大は2022年2月の火力・石油の 8,600kW）と、
   上記の括弧付きで書かれたバイオマス・廃棄物を原典の合計が数えていない5か月です。
-- power_plants_by_prefecture（統計表 1-(2)）は同じ発電所数・最大出力を都道府県別に集計した
+- power_plants_by_prefecture_monthly（統計表 1-(2)）は同じ発電所数・最大出力を都道府県別に集計した
   ものです。こちらは事業者別で、火力の燃料別内訳と水力の揚水式内訳を持つ一方、地域の内訳は
   ありません。事業者と都道府県を突き合わせる鍵は原典にないので、2つの表を結合することは
   できません。全国計は一致します（2020年3月で 5,075 か所・太陽光 10.55GW、
@@ -509,7 +509,7 @@ ORDER BY demand_mwh DESC;
 
 ### 利用上の注意
 
-- 対象が他の発電所の表と違います。power_plants_by_prefecture と power_plants_by_operator は
+- 対象が他の発電所の表と違います。power_plants_by_prefecture_monthly と power_plants_by_operator_monthly は
   電気事業者の発電所を数えたもので、この表は自家用発電所（自らの需要のために発電する設備）です。
   対象が重ならないため、足し合わせても国内の発電設備の全量にはなりません。
 - 報告の対象は発電設備の合計出力が1,000kW以上の自家用発電所です。そのため、単独では
@@ -532,10 +532,10 @@ ORDER BY demand_mwh DESC;
   同じずれを持ちます。
 - 2024年度以降は原典が「自家用発電所等運転半期報集計結果」（発電電力量や送電電力量を含む
   別レイアウトの1ファイル）に統合され、この統計表の形式では配布されていません。
-  2024年度以降の発電所数は captive_power_plants_by_prefecture が年度で、最大出力は
-  captive_power_generation_by_prefecture が月次で持ちます。
+  2024年度以降の発電所数は captive_power_plants_by_prefecture_annual が年度で、最大出力は
+  captive_power_generation_by_prefecture_monthly が月次で持ちます。
 
-## electric_power.captive_power_generation_by_area
+## electric_power.captive_power_generation_by_area_monthly
 
 電力調査統計の統計表 5-(2)「自家用発電実績」を、地域×月×原動力で1レコードとした月次データです。
 2017年4月から2024年3月までの84か月・19,440行を収録します。10地域のみで、全国合計の列はありません。
@@ -571,8 +571,8 @@ power_source_group と power_source_name の組み合わせは次の23通りで�
 
 ### 利用上の注意
 
-- 対象は自家用発電所（自らの需要のために発電する設備）です。power_generation_by_prefecture と
-  power_generation_by_operator は電気事業者の発電実績なので対象が重ならず、足し合わせても
+- 対象は自家用発電所（自らの需要のために発電する設備）です。power_generation_by_prefecture_monthly と
+  power_generation_by_operator_monthly は電気事業者の発電実績なので対象が重ならず、足し合わせても
   国内の発電量の全量にはなりません。
 - 発電所数・最大出力を持つ captive_power_plants_by_area と対象は同じで、地域名も揃えてあります。
   ただしあちらは9月末・3月末の年2回なので、突き合わせられるのは3月と9月だけです。
@@ -619,9 +619,9 @@ power_source_group と power_source_name の組み合わせは次の23通りで�
 - 公表時点を示す欄が原典に無いため、published_as_of は持っていません。
 - 2024年度以降は原典が「自家用発電所等運転半期報集計結果」（発電電力量や送電電力量を含む
   別レイアウトの1ファイル）に統合され、この統計表の形式では配布されていません。
-  2024年度以降は captive_power_generation_by_prefecture に続きます。
+  2024年度以降は captive_power_generation_by_prefecture_monthly に続きます。
 
-## electric_power.captive_power_generation_by_prefecture
+## electric_power.captive_power_generation_by_prefecture_monthly
 
 電力調査統計の統計表 5「自家用発電所等実績」を、都道府県×月×原動力で1レコードとした
 月次データです。2024年4月から2026年3月までの24か月・28,200行を収録します。
@@ -631,8 +631,8 @@ power_source_group と power_source_name の組み合わせは次の23通りで�
 - year: 年（INTEGER、暦年）
 - month: 月（INTEGER）
 - year_month: 年月（VARCHAR、YYYYMM）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コードの上2桁）
-- pref_name: 都道府県名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コードの上2桁）
+- prefecture: 都道府県名（VARCHAR）
 - power_source_group: 原動力の大分類（VARCHAR、水力／火力／火力（燃料別）／原子力／新エネルギー／燃料電池等／蓄電池／合計）
 - power_source_name: 原動力の小分類（VARCHAR、大分類が小分類を持たないときは大分類と同じ値）
 - is_reference: 再掲の行か（BOOLEAN）
@@ -661,7 +661,7 @@ power_source_group と power_source_name の組み合わせは次の25通りで�
 
 ### 利用上の注意
 
-- captive_power_generation_by_area（2017年度〜2023年度）の後継です。原典が2024年度から
+- captive_power_generation_by_area_monthly（2017年度〜2023年度）の後継です。原典が2024年度から
   統計表 5-(1)「自家用発電所数、出力」と 5-(2)「自家用発電実績」を1つに統合し、同時に内訳が
   経済産業局の10地域から47都道府県へ細かくなりました。列の意味と単位は揃えてありますが、
   区分の作りが変わっているので系列として繋ぐ前に定義を確かめてください。
@@ -670,9 +670,9 @@ power_source_group と power_source_name の組み合わせは次の25通りで�
 - capacity_kw は当該月の最大出力です。原典の年度計の欄は期末（3月）の値なので（原典の注7）、
   年度の代表値が要るときは3月の行を使ってください。
 - 発電所数はこの表にありません。原典が年度計の欄にしか持たず、月次の欄は最大出力と電力量だけ
-  なので、captive_power_plants_by_prefecture が年度の粒度で持っています。
-- 対象は自家用発電所（自らの需要のために発電する設備）です。power_generation_by_prefecture と
-  power_plants_by_prefecture は電気事業者の発電実績・発電所なので対象が重ならず、足し合わせても
+  なので、captive_power_plants_by_prefecture_annual が年度の粒度で持っています。
+- 対象は自家用発電所（自らの需要のために発電する設備）です。power_generation_by_prefecture_monthly と
+  power_plants_by_prefecture_monthly は電気事業者の発電実績・発電所なので対象が重ならず、足し合わせても
   都道府県の発電量・発電設備の全量にはなりません。
 - 合計・内訳・再掲が同じ列に並びます。is_reference が true の行（火力のコージェネレーション、
   火力（燃料別）のすべて、新エネルギーのバイオマス）と power_source_name が「計」の行を
@@ -680,7 +680,7 @@ power_source_group と power_source_name の組み合わせは次の25通りで�
 - 火力（燃料別）は火力の原動力別（汽力・ガスタービン・内燃力）を燃料別に置き換えた再掲です
   （原典の注3）。複数の燃料を使う場合は主要な燃料に計上されます（同 注4）。
 - 新エネルギーのバイオマスは火力（燃料別）のバイオマスからの再掲です（原典の注5）。
-  captive_power_generation_by_area とは扱いが違い、こちらは新エネルギーの計に含まれます。
+  captive_power_generation_by_area_monthly とは扱いが違い、こちらは新エネルギーの計に含まれます。
   そのため合計は 水力＋火力の計＋原子力＋新エネルギーの計＋燃料電池等＋蓄電池 から
   バイオマスの再掲を差し引いた値です。廃棄物の行は新エネルギーに無く、火力（燃料別）だけが持ちます。
 - 蓄電池の generation_mwh は充電電力量です（原典の注6）。発電した電力量ではありません。
@@ -699,35 +699,35 @@ power_source_group と power_source_name の組み合わせは次の25通りで�
 - 原典の全国合計のブロックは収録していません（47都道府県の和と一致することを確認しています）。
   全国の数字が要るときは都道府県を合算してください。
 
-## electric_power.captive_power_plants_by_prefecture
+## electric_power.captive_power_plants_by_prefecture_annual
 
 電力調査統計の統計表 5「自家用発電所等実績」のうち発電所数を、都道府県×年度×原動力で
 1レコードとした年度データです。2024年度と2025年度の2年度・2,350行を収録します。
 47都道府県のみで、全国合計のブロックはありません。
 
 - fiscal_year: 年度（INTEGER、4月始まり）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コードの上2桁）
-- pref_name: 都道府県名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コードの上2桁）
+- prefecture: 都道府県名（VARCHAR）
 - power_source_group: 原動力の大分類（VARCHAR、水力／火力／火力（燃料別）／原子力／新エネルギー／燃料電池等／蓄電池／合計）
 - power_source_name: 原動力の小分類（VARCHAR、大分類が小分類を持たないときは大分類と同じ値）
 - is_reference: 再掲の行か（BOOLEAN）
 - plant_count: 自家用発電所数（INTEGER）
 
-power_source_group と power_source_name の組み合わせは captive_power_generation_by_prefecture と
+power_source_group と power_source_name の組み合わせは captive_power_generation_by_prefecture_monthly と
 同じ25通りです。
 
 ### 利用上の注意
 
 - 粒度が年度なのは、原典が発電所数を年度計の欄にしか持たないためです。同じ統計表の
-  最大出力と発電電力量は月次で、captive_power_generation_by_prefecture にあります。
+  最大出力と発電電力量は月次で、captive_power_generation_by_prefecture_monthly にあります。
   年度と月で粒度が違うので、両表の行を1対1に対応づけることはできません。
 - 原典は年度計の最大出力についてのみ期末（3月）の値と注記しており（原典の注7）、
   発電所数がどの時点の数かは書いていません。
 - 2023年度末（2024年3月末）で切れている captive_power_plants_by_area の続きにあたる系列です。
   ただしあちらは10地域で原動力を列に持ち、新エネルギー等の計にバイオマスの再掲を含まないため、
   繋ぐには区分を揃え直す必要があります。
-- 対象は自家用発電所（自らの需要のために発電する設備）です。power_plants_by_prefecture と
-  power_plants_by_operator は電気事業者の発電所を数えたもので対象が重ならず、足し合わせても
+- 対象は自家用発電所（自らの需要のために発電する設備）です。power_plants_by_prefecture_monthly と
+  power_plants_by_operator_monthly は電気事業者の発電所を数えたもので対象が重ならず、足し合わせても
   都道府県の発電設備の全量にはなりません。
 - 報告の対象は発電設備の合計出力が1,000kW以上の自家用発電所です。複数の発電方式を持つ
   発電所は方式ごとに1つとして数えます。
@@ -743,7 +743,7 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
 - 原典の全国合計のブロックは収録していません（47都道府県の和と一致することを確認しています）。
   全国の数字が要るときは都道府県を合算してください。
 
-## electric_power.power_demand_by_municipality
+## electric_power.power_demand_by_municipality_monthly
 
 電力調査統計の統計表 6-(1)「市町村別需要電力量」を、市区町村×月で1レコードとした
 月次データです。2022年度4月から2025年3月までの36か月を収録します。
@@ -753,26 +753,26 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
 - year: 年（INTEGER、暦年）
 - month: 月（INTEGER）
 - year_month: 年月（VARCHAR、YYYYMM）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
-- pref_name: 都道府県名（VARCHAR）
-- municipality_name: 市区町村名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
+- prefecture: 都道府県名（VARCHAR）
+- city_and_county: 市区町村名（VARCHAR）
 - extra_high_and_high_demand_mwh: 特別高圧／高圧の需要電力量（DOUBLE、MWh）
 - low_demand_mwh: 低圧の需要電力量（DOUBLE、MWh）
 - total_demand_mwh: 需要電力量の合計（DOUBLE、MWh）
 - published_as_of: 当該月の値の公表時点（DATE）
 
-## electric_power.reverse_power_flow_by_municipality
+## electric_power.reverse_power_flow_by_municipality_monthly
 
 電力調査統計の統計表 6-(2)「市町村別逆潮流量」を、市区町村×月で1レコードとした
-月次データです。収録範囲と市区町村の粒度は power_demand_by_municipality と同じです。
+月次データです。収録範囲と市区町村の粒度は power_demand_by_municipality_monthly と同じです。
 
 - fiscal_year: 年度（INTEGER、4月始まり）
 - year: 年（INTEGER、暦年）
 - month: 月（INTEGER）
 - year_month: 年月（VARCHAR、YYYYMM）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
-- pref_name: 都道府県名（VARCHAR）
-- municipality_name: 市区町村名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コード 2 桁）
+- prefecture: 都道府県名（VARCHAR）
+- city_and_county: 市区町村名（VARCHAR）
 - hydro_mwh: 水力の逆潮流量（DOUBLE、MWh）
 - thermal_mwh: 火力の逆潮流量（DOUBLE、MWh）
 - nuclear_mwh: 原子力の逆潮流量（DOUBLE、MWh）
@@ -790,9 +790,9 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
 - 単位は MWh です。原典は 1,000kWh 表記で、値は同じです。
 - 市区町村の粒度は、政令指定都市が市単位（区に分かれない）、東京都特別区が区単位です。
 - 原典に市区町村コードの列がないため、市区町村名で持っています。市区町村コードを持つ
-  他のデータと突き合わせるときは pref_name と municipality_name で照合してください。
+  他のデータと突き合わせるときは prefecture と city_and_county で照合してください。
 - **市区町村名は都道府県の中でも一意ではありません。** 北海道に泊村が2つあります
-  （古宇郡泊村と、北方領土の国後郡泊村）。year_month と pref_name と municipality_name で
+  （古宇郡泊村と、北方領土の国後郡泊村）。year_month と prefecture と city_and_county で
   グループ化すると、この2村だけ1グループに2行入ります。
 - 北方領土の6村（色丹村・泊村・留夜別村・留別村・紗那村・蘂取村）は行としては存在しますが、
   値は全期間・全項目が 0 です。
@@ -800,11 +800,11 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
   収録範囲が違うので、同じ期間で比べられません。6-(1) は2024年度、6-(2) は2025年度が
   一覧ページの最新ですが、6-(2) の2025年度はリンクが張られているだけで実体が配信されておらず、
   取得できません。取得できなかった年度はビルドログに警告として残ります。
-- power_demand_by_municipality の契約区分は「特別高圧／高圧」と「低圧」の2つです。
+- power_demand_by_municipality_monthly の契約区分は「特別高圧／高圧」と「低圧」の2つです。
   都道府県別の統計表のように特別高圧と高圧には分かれていません。
   total_demand_mwh は2区分の和なので、区分を足したうえに total も足すと二重計上になります。
 - 逆潮流量は発電設備から系統へ流れた電力量で、発電量そのものではありません。
-  power_generation_by_prefecture の発電電力量とは別の測定です。
+  power_generation_by_prefecture_monthly の発電電力量とは別の測定です。
 - storage_battery_mwh は2023年度に原典へ足された列です。2022年度は NULL になります。
 - 0 ではないが単位（1,000kWh）に満たない値は、原典で「α」と記されています。数値にできないため
   NULL として収録しています。逆潮流量で 8,768 セル（電源別の列 8,517、合計 251）あり、
@@ -817,7 +817,7 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
   2022〜2024年度では、需要電力量・逆潮流量とも差が 0.5 MWh を超える行はありません。
 - 年度計のシートは取り込んでいません。
 
-## electric_power.power_thermal_fuel_by_type
+## electric_power.power_thermal_fuel_by_type_monthly
 
 電力調査統計の統計表 4「火力発電燃料実績」を、燃料種×月で1レコードとした月次データです。
 2016年度4月以降を収録します。全国の値のみで、都道府県別・発電所別の内訳はありません。
@@ -874,13 +874,13 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
 - 消費量は発電用のみで、雑用に使った分は含みません（原典の備考）。
 - 月末貯蔵量は振替・棚卸しによる出入りを調整した後の値です（原典の備考）。
 - 合計や「計」にあたる行は原典にありません。燃料種を足しても二重計上にはなりません。
-- power_generation_by_prefecture の thermal_mwh は同じ火力発電の発電量側の値ですが、
+- power_generation_by_prefecture_monthly の thermal_mwh は同じ火力発電の発電量側の値ですが、
   こちらは投入した燃料の側で、粒度（全国のみ）も単位も違います。
 - 値は後から改定されます。published_as_of がその月の値の公表時点です（2016年度の全月と
   2017年度の前半は原典に記載が無く NULL）。年度計のシートは取り込んでいません。
 - 2015年度以前は旧 Excel 形式での配布のため収録していません。
 
-## total_energy.energy_balance_summary
+## total_energy.energy_balance_by_item_annual
 
 総合エネルギー統計の時系列表を、統計表×項目×系列×年度で1レコードに展開した年度データです。
 1990年度以降を収録します。全国の値のみで、地域別の内訳はありません。
@@ -934,8 +934,8 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
 - area_order: 原典の表での地域の並び順（INTEGER、1 = 全国）
 - area_name: 地域名（VARCHAR、原典の見出しのまま。都道府県は「県」「府」「都」を付けない）
 - area_level: 地域の区分（VARCHAR、全国 / 経済産業局 / 都道府県）
-- pref_code: 都道府県コード（VARCHAR、全国地方公共団体コード2桁）
-- pref_name: 都道府県名（VARCHAR）
+- prefecture_code: 都道府県コード（VARCHAR、全国地方公共団体コード2桁）
+- prefecture: 都道府県名（VARCHAR）
 - price_yen: 給油所の小売価格（DOUBLE、現金価格。単位は price_unit）
 - fuel_tax_yen: 価格に含まれる税（DOUBLE、円/L。ガソリンはガソリン税、軽油は軽油引取税）
 - consumption_tax_rate: 調査日時点の消費税率（DOUBLE、0.1 = 10%）
@@ -947,8 +947,8 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
 - 全国・経済産業局・都道府県の行が同じ列に並びます。area_level で絞らずに平均や合計を取ると混ざります。
 - 都道府県の値は2004年6月14日調査以降のみです。それ以前は全国と経済産業局の値だけです。
 - 北海道と沖縄県は都道府県の列が原典に無く、北海道局と沖縄局の値がそれにあたります。
-  この2行は area_level が 経済産業局 のまま pref_code（01 / 47）を持つので、
-  47都道府県を取り出すときは `pref_code is not null` で絞ります。
+  この2行は area_level が 経済産業局 のまま prefecture_code（01 / 47）を持つので、
+  47都道府県を取り出すときは `prefecture_code is not null` で絞ります。
 - 九州沖縄局は九州局と沖縄局を合わせた地域です。2004年6月より前は九州と沖縄が分かれておらず、
   それ以降も九州沖縄局の行は続くので、経済産業局を足し合わせると九州・沖縄が二重に入ります。
 - 2004年3月29日調査までは消費税抜き、2004年4月5日調査以降は消費税込みの価格です（原典の注記）。

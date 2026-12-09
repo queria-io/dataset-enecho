@@ -3,8 +3,6 @@
    .queria/power_captive_halfyear.csv に保存する。
    電力量は原典どおり kWh で、MWh への換算は stg で行う。 #}
 
-{{ config(materialized='table') }}
-
 select *
 from read_csv(
     '.queria/power_captive_halfyear.csv',

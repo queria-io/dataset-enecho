@@ -2,8 +2,6 @@
    main.py が資源エネルギー庁の公開 Excel を年度ごとに取得・整形して
    .queria/reverse_power_flow_municipality.csv に保存する。 #}
 
-{{ config(materialized='table') }}
-
 select *
 from read_csv(
     '.queria/reverse_power_flow_municipality.csv',

@@ -11,8 +11,8 @@ select
         else cast(left(year_month, 4) as integer) - 1
     end as fiscal_year,
     year_month,
-    pref_code,
-    pref_name,
+    pref_code as prefecture_code,
+    pref_name as prefecture,
     power_source_group,
     power_source_name,
     is_reference,

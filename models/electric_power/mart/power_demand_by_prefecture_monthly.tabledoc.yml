@@ -22,10 +22,10 @@ columns:
     title: 月
   - name: year_month
     title: 年月（YYYYMM）
-  - name: pref_code
+  - name: prefecture_code
     title: 都道府県コード（全国地方公共団体コード 2 桁）
     entity: prefecture
-  - name: pref_name
+  - name: prefecture
     title: 都道府県名
   - name: extra_high_demand_mwh
     title: 特別高圧の電力需要量（MWh）

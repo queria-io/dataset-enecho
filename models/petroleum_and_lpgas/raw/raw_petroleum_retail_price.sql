@@ -2,8 +2,6 @@
    main.py が資源エネルギー庁の公開 Excel（週次ファイル）を取得・整形して
    .queria/petroleum_retail_price.csv に保存する。 #}
 
-{{ config(materialized='table') }}
-
 select *
 from read_csv(
     '.queria/petroleum_retail_price.csv',

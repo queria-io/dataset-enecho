@@ -7,27 +7,30 @@ model-paths: ["models"]
 macro-paths: ["macros", "shared/macros"]
 clean-targets: ["target", "dbt_packages"]
 
+vars:
+  public_names: true
+
 models:
   enecho:
     +database: enecho
     electric_power:
       raw:
-        +materialized: table
+        +materialized: ephemeral
       stg:
-        +materialized: view
+        +materialized: ephemeral
       mart:
         +materialized: table
     total_energy:
       raw:
-        +materialized: table
+        +materialized: ephemeral
       stg:
-        +materialized: view
+        +materialized: ephemeral
       mart:
         +materialized: table
     petroleum_and_lpgas:
       raw:
-        +materialized: table
+        +materialized: ephemeral
       stg:
-        +materialized: view
+        +materialized: ephemeral
       mart:
         +materialized: table
