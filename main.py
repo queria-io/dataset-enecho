@@ -36,7 +36,9 @@ import power_survey
 import power_thermal_fuel
 import total_energy
 
-logging.basicConfig(level=logging.INFO, format="%(message)s")
+# dbt を import した時点でルートロガーにハンドラが付き、basicConfig は force が無いと何もしない。
+# そのままだと INFO が出ず、取得の進み具合（WAF の challenge の待ちを含む）が CI のログに残らない
+logging.basicConfig(level=logging.INFO, format="%(message)s", force=True)
 logger = logging.getLogger("pipelines")
 
 WORK_DIR = Path(".queria")
