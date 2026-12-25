@@ -23,39 +23,75 @@ topics:
 sources: [ep002]
 columns:
   - name: fiscal_year
-    title: 年度（4月始まり）
+    title:
+      ja: 年度（4月始まり）
+      en: Fiscal year (starting in April)
   - name: year
-    title: 年（暦年）
+    title:
+      ja: 年（暦年）
+      en: Year (calendar year)
   - name: month
-    title: 月
+    title:
+      ja: 月
+      en: Month
   - name: year_month
-    title: 年月（YYYYMM）
+    title:
+      ja: 年月（YYYYMM）
+      en: Year and month (YYYYMM)
   - name: prefecture_code
-    title: 都道府県コード（全国地方公共団体コード 2 桁）
+    title:
+      ja: 都道府県コード（全国地方公共団体コード 2 桁）
+      en: Prefecture code (2-digit local government code)
     entity: prefecture
   - name: prefecture
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: city_and_county
-    title: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
+    title:
+      ja: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
+      en: Municipality name (by city for designated cities, by ward for Tokyo special wards)
   - name: hydro_mwh
-    title: 水力の逆潮流量（MWh）
+    title:
+      ja: 水力の逆潮流量（MWh）
+      en: Reverse power flow from hydro (MWh)
   - name: thermal_mwh
-    title: 火力の逆潮流量（MWh）
+    title:
+      ja: 火力の逆潮流量（MWh）
+      en: Reverse power flow from thermal (MWh)
   - name: nuclear_mwh
-    title: 原子力の逆潮流量（MWh）
+    title:
+      ja: 原子力の逆潮流量（MWh）
+      en: Nuclear reverse power flow (MWh)
   - name: wind_mwh
-    title: 風力の逆潮流量（MWh）
+    title:
+      ja: 風力の逆潮流量（MWh）
+      en: Reverse power flow from wind power (MWh)
   - name: geothermal_mwh
-    title: 地熱の逆潮流量（MWh）
+    title:
+      ja: 地熱の逆潮流量（MWh）
+      en: Geothermal reverse power flow (MWh)
   - name: solar_mwh
-    title: 太陽光の逆潮流量（MWh）
+    title:
+      ja: 太陽光の逆潮流量（MWh）
+      en: Solar reverse power flow (MWh)
   - name: biomass_mwh
-    title: バイオマスの逆潮流量（MWh）
+    title:
+      ja: バイオマスの逆潮流量（MWh）
+      en: Reverse power flow from biomass (MWh)
   - name: storage_battery_mwh
-    title: 蓄電池の逆潮流量（MWh。2023年度以降のみで2022年度は NULL）
+    title:
+      ja: 蓄電池の逆潮流量（MWh。2023年度以降のみで2022年度は NULL）
+      en: Reverse power flow from storage batteries (MWh; FY2023 onward only; NULL for FY2022)
   - name: other_mwh
-    title: その他の電源の逆潮流量（MWh）
+    title:
+      ja: その他の電源の逆潮流量（MWh）
+      en: Reverse power flow from other power sources (MWh)
   - name: total_mwh
-    title: 逆潮流量の合計（MWh。電源別の和。四捨五入で一致しない月がある）
+    title:
+      ja: 逆潮流量の合計（MWh。電源別の和。四捨五入で一致しない月がある）
+      en: Total reverse power flow (MWh; sum by power source; some months do not match due to rounding)
   - name: published_as_of
-    title: 当該月の値の公表時点
+    title:
+      ja: 当該月の値の公表時点
+      en: Publication time of the month's values

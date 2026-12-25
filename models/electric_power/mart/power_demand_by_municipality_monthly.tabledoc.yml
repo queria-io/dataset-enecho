@@ -23,25 +23,47 @@ topics:
 sources: [ep002]
 columns:
   - name: fiscal_year
-    title: 年度（4月始まり）
+    title:
+      ja: 年度（4月始まり）
+      en: Fiscal year (starting in April)
   - name: year
-    title: 年（暦年）
+    title:
+      ja: 年（暦年）
+      en: Year (calendar year)
   - name: month
-    title: 月
+    title:
+      ja: 月
+      en: Month
   - name: year_month
-    title: 年月（YYYYMM）
+    title:
+      ja: 年月（YYYYMM）
+      en: Year and month (YYYYMM)
   - name: prefecture_code
-    title: 都道府県コード（全国地方公共団体コード 2 桁）
+    title:
+      ja: 都道府県コード（全国地方公共団体コード 2 桁）
+      en: Prefecture code (2-digit local government code)
     entity: prefecture
   - name: prefecture
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: city_and_county
-    title: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
+    title:
+      ja: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
+      en: Municipality name (by city for designated cities, by ward for Tokyo special wards)
   - name: extra_high_and_high_demand_mwh
-    title: 特別高圧／高圧の需要電力量（MWh。原典で特別高圧と高圧は分かれていない）
+    title:
+      ja: 特別高圧／高圧の需要電力量（MWh。原典で特別高圧と高圧は分かれていない）
+      en: Electricity demand at extra-high/high voltage (MWh; extra-high and high voltage are not separated in the source)
   - name: low_demand_mwh
-    title: 低圧の需要電力量（MWh）
+    title:
+      ja: 低圧の需要電力量（MWh）
+      en: Low-voltage electricity demand (MWh)
   - name: total_demand_mwh
-    title: 需要電力量の合計（MWh。特別高圧／高圧＋低圧）
+    title:
+      ja: 需要電力量の合計（MWh。特別高圧／高圧＋低圧）
+      en: Total electricity demand (MWh. Extra-high voltage/high voltage+low voltage)
   - name: published_as_of
-    title: 当該月の値の公表時点
+    title:
+      ja: 当該月の値の公表時点
+      en: Publication time of the month's values

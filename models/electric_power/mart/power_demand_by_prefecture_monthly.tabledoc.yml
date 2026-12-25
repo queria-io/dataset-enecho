@@ -23,37 +23,71 @@ topics:
 sources: [ep002]
 columns:
   - name: fiscal_year
-    title: 年度（4月始まり）
+    title:
+      ja: 年度（4月始まり）
+      en: Fiscal year (starting in April)
   - name: year
-    title: 年（暦年）
+    title:
+      ja: 年（暦年）
+      en: Year (calendar year)
   - name: month
-    title: 月
+    title:
+      ja: 月
+      en: Month
   - name: year_month
-    title: 年月（YYYYMM）
+    title:
+      ja: 年月（YYYYMM）
+      en: Year and month (YYYYMM)
   - name: prefecture_code
-    title: 都道府県コード（全国地方公共団体コード 2 桁）
+    title:
+      ja: 都道府県コード（全国地方公共団体コード 2 桁）
+      en: Prefecture code (2-digit local government code)
     entity: prefecture
   - name: prefecture
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: extra_high_demand_mwh
-    title: 特別高圧の電力需要量（MWh）
+    title:
+      ja: 特別高圧の電力需要量（MWh）
+      en: Electricity demand at extra-high voltage (MWh)
   - name: extra_high_retailers
-    title: 特別高圧で当該月に需要実績のある小売電気事業者数
+    title:
+      ja: 特別高圧で当該月に需要実績のある小売電気事業者数
+      en: Number of electricity retailers with actual extra-high-voltage demand in the month
   - name: high_demand_mwh
-    title: 高圧の電力需要量（MWh）
+    title:
+      ja: 高圧の電力需要量（MWh）
+      en: High-voltage electricity demand (MWh)
   - name: high_retailers
-    title: 高圧で当該月に需要実績のある小売電気事業者数
+    title:
+      ja: 高圧で当該月に需要実績のある小売電気事業者数
+      en: Number of retail electricity suppliers with high-voltage demand in the month
   - name: low_demand_mwh
-    title: 低圧の電力需要量（MWh）
+    title:
+      ja: 低圧の電力需要量（MWh）
+      en: Low-voltage electricity demand (MWh)
   - name: low_regulated_demand_mwh
-    title: 低圧のうち特定需要（経過措置料金）の電力需要量（MWh）
+    title:
+      ja: 低圧のうち特定需要（経過措置料金）の電力需要量（MWh）
+      en: Low-voltage electricity demand for specified demand (transitional regulated rates) (MWh)
   - name: low_liberalized_demand_mwh
-    title: 低圧のうち自由料金の電力需要量（MWh）
+    title:
+      ja: 低圧のうち自由料金の電力需要量（MWh）
+      en: Low-voltage electricity demand under liberalized rates (MWh)
   - name: low_retailers
-    title: 低圧で当該月に需要実績のある小売電気事業者数
+    title:
+      ja: 低圧で当該月に需要実績のある小売電気事業者数
+      en: Number of retail electricity suppliers with actual low-voltage demand in the month
   - name: total_demand_mwh
-    title: 全電圧計の電力需要量（MWh。特別高圧＋高圧＋低圧）
+    title:
+      ja: 全電圧計の電力需要量（MWh。特別高圧＋高圧＋低圧）
+      en: Electricity demand across all voltage classes (MWh; extra-high + high + low voltage)
   - name: total_retailers
-    title: 全電圧計で当該月に需要実績のある小売電気事業者数（重複を除いた数）
+    title:
+      ja: 全電圧計で当該月に需要実績のある小売電気事業者数（重複を除いた数）
+      en: Number of retail electricity suppliers with actual demand in the month across all voltage classes (excluding duplicates)
   - name: published_as_of
-    title: 当該月の値の公表時点（2017年度以前は原典に記載が無く NULL）
+    title:
+      ja: 当該月の値の公表時点（2017年度以前は原典に記載が無く NULL）
+      en: Publication time of the month's values (NULL for FY2017 and earlier, not given in the source)
