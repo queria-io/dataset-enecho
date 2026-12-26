@@ -20,65 +20,127 @@ topics:
 sources: [ep002]
 columns:
   - name: fiscal_year
-    title: 年度（4月始まり）
+    title:
+      ja: 年度（4月始まり）
+      en: Fiscal year (starting in April)
   - name: year
-    title: 年（暦年）
+    title:
+      ja: 年（暦年）
+      en: Year (calendar year)
   - name: month
-    title: 月
+    title:
+      ja: 月
+      en: Month
   - name: year_month
-    title: 年月（YYYYMM）
+    title:
+      ja: 年月（YYYYMM）
+      en: Year and month (YYYYMM)
   - name: prefecture_code
-    title: 都道府県コード（全国地方公共団体コード 2 桁）
+    title:
+      ja: 都道府県コード（全国地方公共団体コード 2 桁）
+      en: Prefecture code (2-digit local government code)
     entity: prefecture
   - name: prefecture
-    title: 都道府県名
+    title:
+      ja: 都道府県名
+      en: Prefecture name
   - name: hydro_plants
-    title: 水力発電所の発電所数
+    title:
+      ja: 水力発電所の発電所数
+      en: Number of hydroelectric power plants
   - name: hydro_capacity_kw
-    title: 水力発電所の最大出力計（kW）
+    title:
+      ja: 水力発電所の最大出力計（kW）
+      en: Total maximum output of hydroelectric power plants (kW)
   - name: thermal_plants
-    title: 火力発電所の発電所数
+    title:
+      ja: 火力発電所の発電所数
+      en: Number of thermal power plants
   - name: thermal_capacity_kw
-    title: 火力発電所の最大出力計（kW）
+    title:
+      ja: 火力発電所の最大出力計（kW）
+      en: Total maximum output of thermal power plants (kW)
   - name: nuclear_plants
-    title: 原子力発電所の発電所数
+    title:
+      ja: 原子力発電所の発電所数
+      en: Number of nuclear power plants
   - name: nuclear_capacity_kw
-    title: 原子力発電所の最大出力計（kW）
+    title:
+      ja: 原子力発電所の最大出力計（kW）
+      en: Total maximum output of nuclear power plants (kW)
   - name: wind_plants
-    title: 新エネルギー等発電所のうち風力の発電所数
+    title:
+      ja: 新エネルギー等発電所のうち風力の発電所数
+      en: Number of wind power plants among new energy, etc. power plants
   - name: wind_capacity_kw
-    title: 新エネルギー等発電所のうち風力の最大出力計（kW）
+    title:
+      ja: 新エネルギー等発電所のうち風力の最大出力計（kW）
+      en: Total maximum output of wind among new energy, etc. power plants (kW)
   - name: solar_plants
-    title: 新エネルギー等発電所のうち太陽光の発電所数
+    title:
+      ja: 新エネルギー等発電所のうち太陽光の発電所数
+      en: Number of solar power plants among new energy, etc. power plants
   - name: solar_capacity_kw
-    title: 新エネルギー等発電所のうち太陽光の最大出力計（kW）
+    title:
+      ja: 新エネルギー等発電所のうち太陽光の最大出力計（kW）
+      en: Total maximum output of solar among new energy, etc. power plants (kW)
   - name: geothermal_plants
-    title: 新エネルギー等発電所のうち地熱の発電所数
+    title:
+      ja: 新エネルギー等発電所のうち地熱の発電所数
+      en: Number of geothermal power plants among new energy, etc. power plants
   - name: geothermal_capacity_kw
-    title: 新エネルギー等発電所のうち地熱の最大出力計（kW）
+    title:
+      ja: 新エネルギー等発電所のうち地熱の最大出力計（kW）
+      en: Total maximum output of geothermal among new energy, etc. power plants (kW)
   - name: biomass_plants
-    title: バイオマスを主燃料とする発電所数（火力からの再掲で火力と合計に含まれる）
+    title:
+      ja: バイオマスを主燃料とする発電所数（火力からの再掲で火力と合計に含まれる）
+      en: Number of power plants fueled mainly by biomass (restated from thermal and included in thermal and the total)
   - name: biomass_capacity_kw
-    title: バイオマスを主燃料とする発電所の最大出力計（kW。火力からの再掲で火力と合計に含まれる）
+    title:
+      ja: バイオマスを主燃料とする発電所の最大出力計（kW。火力からの再掲で火力と合計に含まれる）
+      en: Total maximum output of power plants fueled mainly by biomass (kW; restated from thermal and included in thermal and the total)
   - name: waste_plants
-    title: 廃棄物を主燃料とする発電所数（火力からの再掲で火力と合計に含まれる）
+    title:
+      ja: 廃棄物を主燃料とする発電所数（火力からの再掲で火力と合計に含まれる）
+      en: Number of power plants fueled mainly by waste (restated from thermal and included in thermal and the total)
   - name: waste_capacity_kw
-    title: 廃棄物を主燃料とする発電所の最大出力計（kW。火力からの再掲で火力と合計に含まれる）
+    title:
+      ja: 廃棄物を主燃料とする発電所の最大出力計（kW。火力からの再掲で火力と合計に含まれる）
+      en: Total maximum output of power plants fueled mainly by waste (kW; restated from thermal and included in thermal and the total)
   - name: storage_battery_plants
-    title: 新エネルギー等発電所のうち蓄電池の設備数（2023年度以降のみで以前は NULL）
+    title:
+      ja: 新エネルギー等発電所のうち蓄電池の設備数（2023年度以降のみで以前は NULL）
+      en: Number of storage battery installations among new energy, etc. power plants (FY2023 onward only, NULL before)
   - name: storage_battery_capacity_kw
-    title: 新エネルギー等発電所のうち蓄電池の最大出力計（kW。2023年度以降のみで以前は NULL）
+    title:
+      ja: 新エネルギー等発電所のうち蓄電池の最大出力計（kW。2023年度以降のみで以前は NULL）
+      en: Total maximum output of storage batteries among new energy, etc. power plants (kW; FY2023 onward only, NULL before)
   - name: new_energy_plants
-    title: 新エネルギー等発電所の計（風力＋太陽光＋地熱＋蓄電池）
+    title:
+      ja: 新エネルギー等発電所の計（風力＋太陽光＋地熱＋蓄電池）
+      en: Total of new energy, etc. power plants (wind + solar + geothermal + storage batteries)
   - name: new_energy_capacity_kw
-    title: 新エネルギー等発電所の最大出力計（kW）
+    title:
+      ja: 新エネルギー等発電所の最大出力計（kW）
+      en: Total maximum output of new energy, etc. power plants (kW)
   - name: other_plants
-    title: その他の発電所数
+    title:
+      ja: その他の発電所数
+      en: Number of other power plants
   - name: other_capacity_kw
-    title: その他の発電所の最大出力計（kW）
+    title:
+      ja: その他の発電所の最大出力計（kW）
+      en: Total maximum output of other power plants (kW)
   - name: total_plants
-    title: 発電所数の合計（水力＋火力＋原子力＋新エネルギー等の計＋その他）
+    title:
+      ja: 発電所数の合計（水力＋火力＋原子力＋新エネルギー等の計＋その他）
+      en: Total number of power plants (hydro + thermal + nuclear + total new energy etc. + other)
   - name: total_capacity_kw
-    title: 最大出力計の合計（kW）
+    title:
+      ja: 最大出力計の合計（kW）
+      en: Total of maximum outputs (kW)
   - name: published_as_of
-    title: 当該月の値の公表時点
+    title:
+      ja: 当該月の値の公表時点
+      en: Publication time of the month's values
