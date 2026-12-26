@@ -22,6 +22,7 @@ from power_survey_common import (
     resolve_sources,
     squash,
 )
+import reuse
 
 logger = logging.getLogger("pipelines")
 
@@ -191,6 +192,11 @@ def download_and_parse(table: dict, csv_path: Path, work_dir: Path | None = None
 
     all_rows: list[tuple] = []
     for fiscal_year, path in resolve_sources(table_no):
+        reused = reuse.previous_rows(csv_path.stem, fiscal_year, output_columns(table))
+        if reused is not None:
+            logger.info(f"  {fiscal_year}年度: {len(reused)} rows (公開中のバージョンから)")
+            all_rows.extend(reused)
+            continue
         xlsx_path = work_dir / f"power_{table_no}_{fiscal_year}.xlsx"
         # 一覧ページに載っていても実体が無い年度がある（6-(2) の2025年度）。
         # 落とした年度は黙って消さずに残す。

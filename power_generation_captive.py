@@ -18,6 +18,7 @@ import openpyxl
 
 from enecho import fetch_file
 from power_survey_common import number, resolve_sources, squash
+import reuse
 
 logger = logging.getLogger("pipelines")
 
@@ -302,6 +303,11 @@ def download_and_parse(csv_path: Path, work_dir: Path | None = None) -> int:
     all_rows: list[tuple] = []
     for fiscal_year, path in resolve_sources(TABLE_NO):
         if fiscal_year < FIRST_FISCAL_YEAR:
+            continue
+        reused = reuse.previous_rows(csv_path.stem, fiscal_year, OUTPUT_COLUMNS)
+        if reused is not None:
+            logger.info(f"  {fiscal_year}年度: {len(reused)} rows (公開中のバージョンから)")
+            all_rows.extend(reused)
             continue
         xlsx_path = work_dir / f"power_generation_captive_{fiscal_year}.xlsx"
         fetch_file(path, xlsx_path)
