@@ -4,8 +4,8 @@
 全調査日を収めた Excel）を取得し、調査日×油種×地域の 1 行 = 1 レコードへ整形して
 CSV に保存する。
 
-ファイル名は公表のたびに変わる（例 261007s5.xlsx）ので、URL は組み立てずに
-調査結果のページから拾う。
+ファイルの URL は公表のたびに変わりうるので、組み立てずに調査結果のページから、
+リンクの文字列にある「【週次ファイル】」で探す。
 
 シートは油種ごと（ハイオク・レギュラー・軽油・灯油店頭・灯油配達）で、調査日が縦、
 地域（全国・経済産業局・都道府県）が横に並ぶ。都道府県の列は 2004年6月14日以降にしか
@@ -28,7 +28,7 @@ logger = logging.getLogger("pipelines")
 
 RESULTS_PATH = "/statistics/petroleum_and_lpgas/pl007/results.html"
 WEEKLY_FILE_PATTERN = re.compile(
-    r"/statistics/petroleum_and_lpgas/pl007/xlsx/\d{6}s5\.xlsx"
+    r'<a\s[^>]*href="([^"]+\.xlsx)"[^>]*>[^<]*【週次ファイル】'
 )
 
 # シート名と単位。単位は見出しの「（\/ﾘｯﾄﾙ）」「（\/18ﾘｯﾄﾙ）」でも確かめる。
