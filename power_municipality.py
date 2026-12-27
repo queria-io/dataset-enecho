@@ -198,8 +198,7 @@ def download_and_parse(table: dict, csv_path: Path, work_dir: Path | None = None
             all_rows.extend(reused)
             continue
         xlsx_path = work_dir / f"power_{table_no}_{fiscal_year}.xlsx"
-        # 一覧ページに載っていても実体が無い年度がある（6-(2) の2025年度）。
-        # 落とした年度は黙って消さずに残す。
+        # 一覧ページに掲載されたファイルが未配信の場合は、該当年度を警告に残す。
         if not fetch_file(path, xlsx_path, missing_ok=True):
             logger.warning(f"  {fiscal_year}年度: 一覧に載っているが取得できない（{path}）")
             continue
