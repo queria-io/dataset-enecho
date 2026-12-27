@@ -12,28 +12,52 @@ description:
     The source is the statistics published by the Agency for Natural Resources and Energy.
 image: cover.png
 topics:
-  - 資源エネルギー庁
-  - 経済産業省
-  - 総合エネルギー統計
-  - エネルギー
-  - 電力調査統計
-  - 電力需要
-  - 発電
-  - 発電所
-  - 設備容量
-  - 逆潮流
-  - 再生可能エネルギー
-  - 市区町村
-  - 火力発電
-  - 燃料
-  - 自家用発電
-  - 自家消費
-  - コージェネレーション
-  - 石油製品価格調査
-  - ガソリン価格
-  - 軽油
-  - 灯油
-  - 給油所
+  ja:
+    - 資源エネルギー庁
+    - 経済産業省
+    - 総合エネルギー統計
+    - エネルギー
+    - 電力調査統計
+    - 電力需要
+    - 発電
+    - 発電所
+    - 設備容量
+    - 逆潮流
+    - 再生可能エネルギー
+    - 市区町村
+    - 火力発電
+    - 燃料
+    - 自家用発電
+    - 自家消費
+    - コージェネレーション
+    - 石油製品価格調査
+    - ガソリン価格
+    - 軽油
+    - 灯油
+    - 給油所
+  en:
+    - Agency for Natural Resources and Energy
+    - Ministry of Economy, Trade and Industry
+    - comprehensive energy statistics
+    - energy
+    - electric power statistics
+    - electricity demand
+    - power generation
+    - power plants
+    - installed capacity
+    - reverse power flow
+    - renewable energy
+    - municipalities
+    - thermal power
+    - fuels
+    - captive power generation
+    - self-consumption
+    - cogeneration
+    - petroleum product price survey
+    - gasoline prices
+    - diesel
+    - kerosene
+    - gas stations
 language: ja
 licenses:
   - JP-PDL-1.0
