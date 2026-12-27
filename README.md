@@ -956,3 +956,7 @@ power_source_group と power_source_name の組み合わせは captive_power_gen
   この間で価格が5%ほど跳ぶので、長期の推移は includes_consumption_tax を見て扱います。
 - 灯油の fuel_tax_yen は NULL です。原典に税の列がありません。
 - 2011年3月14日調査は都道府県の値が無く（全国と経済産業局のみ）、3月22日調査は東北6県の値がありません。
+
+## ライセンス
+
+このリポジトリのコードのライセンスは [MIT](LICENSE.md) です。データには適用されません。データの利用条件は、出典の説明を確認してください。
