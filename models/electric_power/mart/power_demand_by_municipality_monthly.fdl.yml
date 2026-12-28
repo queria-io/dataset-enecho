@@ -1,0 +1,78 @@
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: electric_power.power_demand_by_municipality_monthly
+title:
+  ja: 市町村別需要電力量（2022年度〜・月次）
+  en: Electricity demand by municipality (FY2022 onward, monthly)
+description:
+  ja: '電力調査統計の、市区町村別・月次の需要電力量です（MWh、2022 年度〜）。
+
+
+    - 市区町村コードの列はありません。市区町村名は、同じ都道府県の中でも重複することがあります（北海道の泊村など）。
+
+    - 政令指定都市は市単位、東京都特別区は区単位で収録しています。'
+  en: 'Monthly electricity demand by municipality, from the Electric Power Statistics
+    Survey (MWh, FY2022 onward).
+
+
+    - There is no municipality code column. Municipality names can be duplicated even
+    within a prefecture (for example, Tomari Village in Hokkaido).
+
+    - Designated cities are recorded at the city level, and the special wards of Tokyo
+    at the ward level.'
+topics:
+- 経済産業省
+- 資源エネルギー庁
+- 電力調査統計
+- 電力需要
+- 市区町村
+- エネルギー
+sources:
+- ep002
+columns:
+- name: fiscal_year
+  title:
+    ja: 年度（4月始まり）
+    en: Fiscal year (starting in April)
+- name: year
+  title:
+    ja: 年（暦年）
+    en: Year (calendar year)
+- name: month
+  title:
+    ja: 月
+    en: Month
+- name: year_month
+  title:
+    ja: 年月（YYYYMM）
+    en: Year and month (YYYYMM)
+- name: prefecture_code
+  title:
+    ja: 都道府県コード（全国地方公共団体コード 2 桁）
+    en: Prefecture code (2-digit local government code)
+  entity: jp.prefecture
+- name: prefecture
+  title:
+    ja: 都道府県名
+    en: Prefecture name
+- name: city_and_county
+  title:
+    ja: 市区町村名（政令指定都市は市単位、東京都特別区は区単位）
+    en: Municipality name (by city for designated cities, by ward for Tokyo special
+      wards)
+- name: extra_high_and_high_demand_mwh
+  title:
+    ja: 特別高圧／高圧の需要電力量（MWh。原典で特別高圧と高圧は分かれていない）
+    en: Electricity demand at extra-high/high voltage (MWh; extra-high and high voltage
+      are not separated in the source)
+- name: low_demand_mwh
+  title:
+    ja: 低圧の需要電力量（MWh）
+    en: Low-voltage electricity demand (MWh)
+- name: total_demand_mwh
+  title:
+    ja: 需要電力量の合計（MWh。特別高圧／高圧＋低圧）
+    en: Total electricity demand (MWh. Extra-high voltage/high voltage+low voltage)
+- name: published_as_of
+  title:
+    ja: 当該月の値の公表時点
+    en: Publication time of the month's values

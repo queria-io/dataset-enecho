@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: electric_power.power_generation_by_operator_monthly
 title:
   ja: 事業者別発電実績（2016年度〜・月次）
   en: Power generation by operator (FY2016 onward, monthly)

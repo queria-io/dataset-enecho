@@ -1,0 +1,5 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: total_energy
+title:
+  ja: 総合エネルギー統計
+  en: Comprehensive Energy Statistics
