@@ -20,6 +20,7 @@ topics:
   - 再生可能エネルギー
   - 都道府県
   - エネルギー
+primary_key: [year_month, prefecture_code]
 sources: [ep002]
 columns:
   - name: fiscal_year

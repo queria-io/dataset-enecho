@@ -20,6 +20,7 @@ topics:
   - エネルギー
   - CO2排出量
   - 電源構成
+primary_key: [table_no, item_name, series, value_type, fiscal_year]
 sources: [total_energy]
 columns:
   - name: table_no

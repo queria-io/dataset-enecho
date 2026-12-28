@@ -20,6 +20,7 @@ topics:
   - LNG
   - 石炭
   - エネルギー
+primary_key: [year_month, fuel_name]
 sources: [ep002]
 columns:
   - name: fiscal_year

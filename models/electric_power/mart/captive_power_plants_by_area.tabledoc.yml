@@ -23,6 +23,7 @@ topics:
   - コージェネレーション
   - 地域
   - エネルギー
+primary_key: [year_month, area_name]
 sources: [ep002]
 columns:
   - name: fiscal_year
