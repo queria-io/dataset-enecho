@@ -1,0 +1,5 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: petroleum_and_lpgas
+title:
+  ja: 石油製品価格調査
+  en: Petroleum product price survey

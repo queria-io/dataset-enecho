@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: electric_power.captive_power_generation_by_area_monthly
 title:
   ja: 自家用発電実績（地域別・原動力別・2017年度〜・月次）
   en: Captive power generation by region and power source (FY2017 onward, monthly)

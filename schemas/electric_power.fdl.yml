@@ -1,0 +1,5 @@
+$schema: https://fdl.queria.io/schemas/schema/v1.json
+schema: electric_power
+title:
+  ja: 電力調査統計
+  en: Electric Power Statistics
