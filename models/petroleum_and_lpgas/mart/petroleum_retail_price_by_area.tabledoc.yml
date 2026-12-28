@@ -21,6 +21,7 @@ topics:
   - 給油所
   - ガソリンスタンド
   - エネルギー
+primary_key: [survey_date, product_name, area_level, area_order]
 sources: [pl007]
 columns:
   - name: survey_date

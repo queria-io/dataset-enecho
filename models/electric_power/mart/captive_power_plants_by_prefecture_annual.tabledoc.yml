@@ -23,6 +23,7 @@ topics:
   - 太陽光発電
   - 都道府県
   - エネルギー
+primary_key: [fiscal_year, prefecture_code, power_source_group, power_source_name]
 sources: [ep002]
 columns:
   - name: fiscal_year
